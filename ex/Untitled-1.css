@@ -1,0 +1,16 @@
+*
+{
+    background-color:black;
+}
+.navbar1
+{
+    text-align: right;
+    margin: 50px;
+}
+.navbar1 a
+{
+    margin: 20px;
+    color:white;
+    text-decoration: none;
+    font-size: 20px;
+}

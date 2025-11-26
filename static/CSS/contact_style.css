@@ -1,0 +1,120 @@
+.navbar-toggler-icon,.navbar-toggler
+{
+    background-color: mediumpurple;
+}
+
+
+.navbar-nav .nav-item .nav-link:hover
+{
+    color: mediumpurple !important;
+}
+
+
+.nav-link
+{
+    color: white;
+}
+
+
+.navbar-nav
+{
+    padding: 40px;
+    text-align: center;
+    font-size: 20px; 
+}
+
+
+
+.title
+{
+    margin: 50px;
+    margin-left: 200px;
+}
+
+.col2
+{
+    margin: 50px;
+}
+
+
+.col2 input,.col2 textarea
+{
+    width: 600px;
+    background-color: #262626 ;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.col2 input
+{
+    height: 60px;
+}
+
+.col2 textarea
+{
+    height: 230px;
+}
+
+.button input
+{
+    background-color: mediumpurple;
+    border-radius: 10px;
+    width: 300px;
+    height: 70px;
+}
+
+.mail
+{
+    padding-left: 200px;
+}
+
+.mail i
+{
+    font-size: 30px;
+    color: mediumpurple;
+}
+
+
+.call
+{
+    margin-top: 100px;
+    padding-left: 200px;
+}
+
+.call i
+{
+    font-size: 30px;
+    color: mediumpurple;
+}
+
+
+.icons
+{
+    padding-left: 160px;
+}
+
+.icon-link
+{
+    padding-left: 50px;
+}
+
+.icons i
+{
+    font-size: 30px;
+    padding-top: 200px;
+}
+
+.icons i:hover
+{
+    color: mediumpurple;
+}
+
+p
+{
+    font-size: 30px;
+}
+
+
+
+
+

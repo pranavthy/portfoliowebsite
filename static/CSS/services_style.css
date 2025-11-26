@@ -1,0 +1,111 @@
+.navbar-toggler-icon,.navbar-toggler
+{
+    background-color: mediumpurple;
+}
+
+
+.navbar-nav .nav-item .nav-link:hover
+{
+    color: mediumpurple !important;
+}
+
+
+.nav-link
+{
+    color: white;
+}
+
+
+.navbar-nav
+{
+    padding: 40px;
+    text-align: center;
+    font-size: 20px; 
+}
+
+
+.title
+{
+    color: mediumpurple;
+    padding: 70px;
+    padding-left: 650px;
+}
+
+.content1
+{
+    margin: 80px;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+.content2
+{
+    margin: 80px;
+    margin-left: 180px;
+    margin-top: 30px;
+}
+
+.content3
+{
+    margin: 80px;
+    margin-left: 300px;
+    margin-top: 30px;
+}
+
+.card
+{
+    color: white;
+    width: 400px;
+    height: 350px;
+    border: 2px;
+    border-radius: 20px;
+}
+
+.card-body
+{
+    border-radius: 20px;
+    transition: background 0.5s,transform 0.5s;
+}
+
+.card-title
+{
+    transition: background 0.5s,transform 0.5s;
+}
+
+.card-subtitle
+{
+    transition: background 0.5s,transform 0.5s;
+}
+
+.card-text
+{
+    transition: background 0.5s,transform 0.5s;
+}
+
+.card-link
+{
+    text-decoration: none;
+    color: white;
+    transition: background 0.5s,transform 0.5s;
+}
+
+.card-body:hover
+{
+    background-color: mediumpurple !important;
+    transform: translateY(-20px);
+}
+
+.card-body:hover .card-title,.card-body:hover .card-subtitle,.card-body:hover .card-text,.card-body:hover .card-link
+{
+    background-color: mediumpurple !important;
+}
+
+.card-link:hover
+{
+   color: black;
+}
+
+
+
+
+

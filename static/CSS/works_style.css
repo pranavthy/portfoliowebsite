@@ -1,0 +1,119 @@
+.navbar-toggler-icon,.navbar-toggler
+{
+    background-color: mediumpurple;
+}
+
+
+.navbar-nav .nav-item .nav-link:hover
+{
+    color: mediumpurple !important;
+}
+
+
+.nav-link
+{
+    color: white;
+}
+
+
+.navbar-nav
+{
+    padding: 40px;
+    text-align: center;
+    font-size: 20px; 
+}
+
+
+
+
+*
+{
+    background-color: black;
+    color: white;
+}
+
+.title
+{
+    color: mediumpurple;
+    padding: 40px;
+    padding-left: 650px;
+}
+
+.image
+{
+    margin-left: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.image img
+{
+    width: 400px;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.layer
+{
+    width: 0;
+    height: 0;
+    background: linear-gradient(rgba(0,0,0,0.8),mediumorchid);
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    text-align: center;
+    padding-top: 30px;
+    overflow: hidden;
+    transition: height 0.5s;
+}
+
+.image:hover .layer
+{
+    width: 400px;
+    height: 500px;
+}
+
+.icon
+{
+    width: 60px;
+    height: 60px;
+    margin-left: 170px;
+    background-color: mediumorchid;
+    border-radius: 50%;
+}
+
+.icon-link
+{
+    padding-top: 15px;
+    background-color: mediumorchid;
+    border-radius: 50%;
+}
+
+
+svg
+{
+    font-size: 30px;
+    background-color: mediumorchid;
+    color: white;
+}
+
+p
+{
+    background: transparent;
+}
+
+.app
+{
+    margin-top: 50px;
+}
+.apps
+{
+    padding: 30px;
+}
+
+
+
+
+

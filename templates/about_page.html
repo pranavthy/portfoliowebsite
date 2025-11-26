@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>about_page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+     <!--CSS of Bootstrap-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+     <!--Javascript  of Bootstrap-->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+     
+     <!--CSS FOR SCROLL ANIMATION-->
+     <link href="/static/CSS/aos.css" rel="stylesheet">
+
+     <!--My CSS-->
+    <link href="/static/CSS/common_style.css" rel="stylesheet" />
+    <link href="/static/CSS/about_style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <nav class="navbar navbar-dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="sidebar">
+                <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                    aria-labelledby="offcanvasDarkNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasDarkNavbar">MENU</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/about">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/services">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/work">Works and Projects</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/contact">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12 col-lg-5">
+                <h1 class="sub-title">ABOUT ME</h1>
+                <p class="content">I am a passionate web developer skilled in front-end and back-end technologies 
+                    like HTML, CSS, JavaScript, React, Node.js, and databases. I specialize in building responsive, 
+                    user-friendly, and efficient web applications. My experience includes developing a full-stack web app 
+                    for workflow management with real-time updates. I enjoy problem-solving, optimizing performance, 
+                    and staying updated with the latest web trends.</p>
+                <div class="titles">
+                    <nav class="navbar">
+                        <a href="/skills" class="navlink" target="page" data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1000">Skills</a>
+                        <a href="/experience" class="navlink" target="page" data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">Experience</a>
+                        <a href="/education" class="navlink" target="page" data-aos="fade-down" data-aos-easing="linear" data-aos-duration="2000">Education</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="col-12 col-lg-7">
+                <div class="info-box"><!--data-aos="fade-up" data-aos-anchor-placement="center-center"-->
+                    <iframe name="page"></iframe>     
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/JAVASCRIPT/aos.js"></script>
+    <script src="/static/JAVASCRIPT/main.js"></script>
+</body>
+
+</html>

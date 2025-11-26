@@ -1,0 +1,115 @@
+.navbar-toggler-icon,.navbar-toggler
+{
+    background-color: mediumpurple;
+}
+
+
+.navbar-nav .nav-item .nav-link:hover
+{
+    color: mediumpurple !important;
+}
+
+
+.nav-link
+{
+    color: white;
+}
+
+
+.navbar-nav
+{
+    padding: 40px;
+    text-align: center;
+    font-size: 20px; 
+}
+
+
+*
+{
+    color:white;
+}
+
+.sub-title
+{
+    font-size: 60px;
+    padding: 50px;
+    margin-left: 80px;
+    color: mediumpurple;
+}
+
+.content
+{
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.titles
+{
+    margin: 10px;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+.navbar
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.navlink
+{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    
+}
+
+.navlink::after
+{
+    content: '';
+    width: 0;
+    height: 4px;
+    background: mediumpurple;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+.navlink:hover::after
+{
+    width: 100%;
+}
+
+.navlink:focus
+{
+    color: mediumpurple;
+}
+
+.col-lg-5
+{
+    padding: 50px;
+    padding-top: 30px;
+}
+
+.info-box
+{
+    margin: 70px;
+    overflow: hidden;
+    border: 2px solid mediumpurple;
+    border-radius: 100px;
+    
+}
+
+.info-box iframe
+{
+    width: 700px;
+    height: 500px;
+}
+
+
+
+
+
